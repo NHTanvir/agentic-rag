@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-rag"
+version = "0.1.0"
+description = "Agentic RAG in Python: Claude searches and reads your docs in a loop, then every citation is checked"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.0"]
+keywords = ["agentic-rag", "rag", "retrieval-augmented-generation", "ai-agents", "bm25", "claude", "anthropic", "citations"]
+
+[project.scripts]
+agentic-rag = "agentic_rag.cli:main"
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/agentic-rag"
